@@ -1,0 +1,7 @@
+algorithm_name,Almost sorted,Common prefix,Random,Reversed sorted
+MSD Radix + StringQuickSort,19716.0,382337.0,22008.0,19124.0
+MSD Radix Sort,14454.0,374486.0,14454.0,14454.0
+Standard MergeSort,37550.0,1902810.0,44509.0,28076.0
+Standard QuickSort,407240.0,3305340.0,475342.0,459724.0
+String MergeSort LCP,14134.0,207888.0,27969.0,11896.0
+String QuickSort,31219.0,214690.0,36282.0,30086.0

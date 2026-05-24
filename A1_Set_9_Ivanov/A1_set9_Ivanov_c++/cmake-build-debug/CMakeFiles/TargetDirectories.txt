@@ -1,0 +1,3 @@
+/Users/ivan/CLionProjects/A1_set9_Ivanov/cmake-build-debug/CMakeFiles/A1_set9_Ivanov.dir
+/Users/ivan/CLionProjects/A1_set9_Ivanov/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/ivan/CLionProjects/A1_set9_Ivanov/cmake-build-debug/CMakeFiles/rebuild_cache.dir
